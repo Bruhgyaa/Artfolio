@@ -1,4 +1,4 @@
-[
+export default [
   {
     "id": 1,
     "title": "Seeking a Visual Artist for a Short Film Project",
