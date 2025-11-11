@@ -1,5 +1,5 @@
 import React from 'react';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { createHashRouter, RouterProvider } from 'react-router-dom';
 import App from './App';
 import Home from './pages/Home';
 import UserProfile from './pages/UserProfile';
@@ -16,7 +16,7 @@ import Dashboard from './pages/Dashboard';
 import Messaging from './pages/Messaging';
 import Welcome from './pages/Welcome';
 
-const router = createBrowserRouter([
+const router = createHashRouter([
   {
     path: '/',
     element: <App />,
